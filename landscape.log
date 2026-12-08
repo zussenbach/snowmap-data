@@ -1,0 +1,17 @@
+tile Copernicus_DSM_COG_10_N45_00_E005_00_DEM.tif
+tile Copernicus_DSM_COG_10_N45_00_E006_00_DEM.tif
+tile Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif
+tile Copernicus_DSM_COG_10_N45_00_E008_00_DEM.tif
+tile Copernicus_DSM_COG_10_N45_00_E009_00_DEM.tif
+tile Copernicus_DSM_COG_10_N46_00_E005_00_DEM.tif
+tile Copernicus_DSM_COG_10_N46_00_E006_00_DEM.tif
+tile Copernicus_DSM_COG_10_N46_00_E007_00_DEM.tif
+tile Copernicus_DSM_COG_10_N46_00_E008_00_DEM.tif
+tile Copernicus_DSM_COG_10_N46_00_E009_00_DEM.tif
+tile Copernicus_DSM_COG_10_N47_00_E005_00_DEM.tif
+tile Copernicus_DSM_COG_10_N47_00_E006_00_DEM.tif
+tile Copernicus_DSM_COG_10_N47_00_E007_00_DEM.tif
+tile Copernicus_DSM_COG_10_N47_00_E008_00_DEM.tif
+tile Copernicus_DSM_COG_10_N47_00_E009_00_DEM.tif
+cells (320, 320) nodata 0.00% min 166.8612823486328 max 4688.29736328125
+done {'x0': 308000, 'y1': 5198000, 'res': 500, 'nx': 320, 'ny': 320, 'src': 'Copernicus GLO-30 (ESA), averaged to 500 m'}
