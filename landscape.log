@@ -1,0 +1,36 @@
+/usr/lib/python3/dist-packages/osgeo/osr.py:410: FutureWarning: Neither osr.UseExceptions() nor osr.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+  warnings.warn(
+dsm 2609-1115 swisssurface3d-raster_2021_2609-1115_0.5_2056_5728.tif
+dsm 2609-1116 swisssurface3d-raster_2021_2609-1116_0.5_2056_5728.tif
+dsm 2609-1117 swisssurface3d-raster_2021_2609-1117_0.5_2056_5728.tif
+dsm 2609-1118 swisssurface3d-raster_2021_2609-1118_0.5_2056_5728.tif
+dsm 2610-1115 swisssurface3d-raster_2021_2610-1115_0.5_2056_5728.tif
+dsm 2610-1116 swisssurface3d-raster_2022_2610-1116_0.5_2056_5728.tif
+dsm 2610-1117 swisssurface3d-raster_2022_2610-1117_0.5_2056_5728.tif
+dsm 2610-1118 swisssurface3d-raster_2022_2610-1118_0.5_2056_5728.tif
+dsm 2611-1115 swisssurface3d-raster_2022_2611-1115_0.5_2056_5728.tif
+dsm 2611-1116 swisssurface3d-raster_2022_2611-1116_0.5_2056_5728.tif
+dsm 2611-1117 swisssurface3d-raster_2022_2611-1117_0.5_2056_5728.tif
+dsm 2611-1118 swisssurface3d-raster_2022_2611-1118_0.5_2056_5728.tif
+dsm 2612-1115 swisssurface3d-raster_2022_2612-1115_0.5_2056_5728.tif
+dsm 2612-1116 swisssurface3d-raster_2021_2612-1116_0.5_2056_5728.tif
+dsm 2612-1117 swisssurface3d-raster_2021_2612-1117_0.5_2056_5728.tif
+dsm 2612-1118 swisssurface3d-raster_2022_2612-1118_0.5_2056_5728.tif
+dtm 2609-1115 swissalti3d_2024_2609-1115_0.5_2056_5728.tif
+dtm 2609-1116 swissalti3d_2024_2609-1116_0.5_2056_5728.tif
+dtm 2609-1117 swissalti3d_2024_2609-1117_0.5_2056_5728.tif
+dtm 2609-1118 swissalti3d_2024_2609-1118_0.5_2056_5728.tif
+dtm 2610-1115 swissalti3d_2024_2610-1115_0.5_2056_5728.tif
+dtm 2610-1116 swissalti3d_2024_2610-1116_0.5_2056_5728.tif
+dtm 2610-1117 swissalti3d_2024_2610-1117_0.5_2056_5728.tif
+dtm 2610-1118 swissalti3d_2024_2610-1118_0.5_2056_5728.tif
+dtm 2611-1115 swissalti3d_2024_2611-1115_0.5_2056_5728.tif
+dtm 2611-1116 swissalti3d_2024_2611-1116_0.5_2056_5728.tif
+dtm 2611-1117 swissalti3d_2024_2611-1117_0.5_2056_5728.tif
+dtm 2611-1118 swissalti3d_2024_2611-1118_0.5_2056_5728.tif
+dtm 2612-1115 swissalti3d_2024_2612-1115_0.5_2056_5728.tif
+dtm 2612-1116 swissalti3d_2024_2612-1116_0.5_2056_5728.tif
+dtm 2612-1117 swissalti3d_2024_2612-1117_0.5_2056_5728.tif
+dtm 2612-1118 swissalti3d_2024_2612-1118_0.5_2056_5728.tif
+tiles 16 16
+done (6000, 6000) tree share 0.58 24890241
