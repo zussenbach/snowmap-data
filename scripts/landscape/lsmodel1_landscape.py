@@ -69,7 +69,14 @@ for it in stac_items('ch.swisstopo.geologie-geocover'):
                     vecs += [os.path.join(r, x) for x in fs if x.lower().endswith(('.gpkg', '.shp', '.gdb'))]
                 vecs += [os.path.join(r) for r, _, _ in os.walk(d) if r.lower().endswith('.gdb')]
             elif f.lower().endswith(('.gpkg', '.shp')): vecs.append(f)
-vecs = sorted(set(vecs)); print('geocover files', vecs, flush=True)
+# one GeoPackage per sheet, French version when there is one (the zips also hold a .gdb packed with Windows paths
+# and the same data in other languages)
+gp = sorted(v for v in set(vecs) if v.lower().endswith('.gpkg'))
+pick = {}
+for v in gp:
+    sheet = v.replace('\\', '/').split('/')[-1]
+    if sheet not in pick or '\\fr\\' in v or '/fr/' in v: pick[sheet] = v
+vecs = sorted(pick.values()); print('geocover files', vecs, flush=True)
 rep = []
 for v in vecs:
     try: ds = ogr.Open(v)
@@ -99,7 +106,8 @@ mem = ogr.GetDriverByName('Memory').CreateDataSource('m'); ml = mem.CreateLayer(
 ml.CreateField(ogr.FieldDefn('c', ogr.OFTInteger))
 SKIP = ('id', 'uuid', 'objectid', 'shape_', 'fid', 'globalid', 'created', 'modified', 'date', 'datum', 'erst', 'revis')
 for v in vecs:
-    ds = ogr.Open(v)
+    try: ds = ogr.Open(v)
+    except Exception as e: print('skip', v, e, flush=True); continue
     if ds is None: continue
     for li in range(ds.GetLayerCount()):
         L = ds.GetLayer(li); dfn = L.GetLayerDefn()
