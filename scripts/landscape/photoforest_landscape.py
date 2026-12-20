@@ -4,10 +4,10 @@
 import subprocess, sys, os, zipfile, glob
 R = 'https://github.com/zussenbach/snowmap-data'
 os.makedirs('laser', exist_ok=True)
-for i in range(1, 5):
-    subprocess.check_call(['git', 'fetch', '-q', '--depth', '1', R, 'landscape-lidar%d' % i])
-    subprocess.check_call('git archive FETCH_HEAD | tar -x -C laser', shell=True)
-    subprocess.check_call(['unzip', '-o', '-q', 'laser/lidar%d_landscape_part1.zip' % i, '-d', 'laser'])
+import urllib.request
+for i in range(1, 5):   # the branch files, straight from the public repo
+    f = 'laser/lidar%d.zip' % i; urllib.request.urlretrieve(R + '/raw/landscape-lidar%d/lidar%d_landscape_part1.zip' % (i, i), f)
+    zipfile.ZipFile(f).extractall('laser'); print('laser part', i, os.path.getsize(f), flush=True)
 subprocess.check_call([sys.executable, '-m', 'venv', '/tmp/pv'])
 subprocess.check_call(['/tmp/pv/bin/pip', 'install', '-q', 'numpy', 'opencv-python-headless', 'pyproj'])
 subprocess.check_call(['/tmp/pv/bin/python', '-u', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'photo_forest.py'), '372000', '5103000', '402000', '5133000', 'laser', 'out'])
