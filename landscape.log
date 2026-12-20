@@ -1,0 +1,28 @@
+tiles 256
+tile 1 / 256 2607-1102 trees so far 3767 3 s
+tile 11 / 256 2607-1112 trees so far 5576 27 s
+tile 21 / 256 2608-1106 trees so far 12870 50 s
+tile 31 / 256 2608-1116 trees so far 15456 101 s
+tile 41 / 256 2609-1110 trees so far 16900 122 s
+tile 51 / 256 2610-1104 trees so far 76536 148 s
+tile 61 / 256 2610-1114 trees so far 110685 173 s
+tile 71 / 256 2611-1108 trees so far 153607 198 s
+tile 81 / 256 2612-1102 trees so far 210677 223 s
+tile 91 / 256 2612-1112 trees so far 244532 248 s
+tile 101 / 256 2613-1106 trees so far 297773 274 s
+tile 111 / 256 2613-1116 trees so far 394567 303 s
+tile 121 / 256 2614-1110 trees so far 440426 328 s
+tile 131 / 256 2615-1104 trees so far 486744 351 s
+tile 141 / 256 2615-1114 trees so far 548252 378 s
+tile 151 / 256 2616-1108 trees so far 555373 400 s
+tile 161 / 256 2617-1102 trees so far 558926 422 s
+tile 171 / 256 2617-1112 trees so far 575394 446 s
+tile 181 / 256 2618-1106 trees so far 595806 470 s
+tile 191 / 256 2618-1116 trees so far 614536 495 s
+tile 201 / 256 2619-1110 trees so far 678433 519 s
+tile 211 / 256 2620-1104 trees so far 719073 544 s
+tile 221 / 256 2620-1114 trees so far 760208 569 s
+tile 231 / 256 2621-1108 trees so far 811635 594 s
+tile 241 / 256 2622-1102 trees so far 827301 620 s
+tile 251 / 256 2622-1112 trees so far 846484 645 s
+done cells 222 trees 846867 size 6779966 657 s
