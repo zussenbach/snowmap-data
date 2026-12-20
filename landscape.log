@@ -1,0 +1,17 @@
+bbox 7.579809,46.126487,7.629864,46.160732
+alti tiles 25
+geocover files ['geo/geologie-geocover_1307_2056.gpkg/GPKG\\fr\\122_Vissoie.gpkg', 'geo/geologie-geocover_1327_2056.gpkg/GPKG\\fr\\169_Evolene.gpkg', 'geo/geologie-geocover_fullcoverage_2056.gpkg/GC-V-CH\\fr\\GeoCover_CH.gpkg']
+geo classes 63 polygons 792
+sentinel S2C_32TLS_20250204_0_L2A 0.306543
+lsmodel1_landscape_part3.zip 19 MB
+lsmodel1_landscape_part1.zip 0 MB
+lsmodel1_landscape_part4.zip 17 MB
+lsmodel1_landscape_part5.zip 18 MB
+lsmodel1_landscape_part2.zip 17 MB
+done ['geo_layers.txt', 'geo.tif', 'geo_legend.json', 's2_jan.tif', 's2_jan.json', 'dem05_q0.tif', 'dem05_q1.tif', 'dem05_q2.tif', 'dem05_q3.tif']
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
+swig/python detected a memory leak of type 'OGRFeatureShadow *', no destructor found.
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
+swig/python detected a memory leak of type 'OGRGeometryShadow *', no destructor found.
+swig/python detected a memory leak of type 'OGRFeatureShadow *', no destructor found.
