@@ -1,0 +1,36 @@
+# Which lifts and pistes are open in Val d'Anniviers, from infosnow (APG|SGA).
+# Saves data/vercorin/lift-status/latest.json (the Snowmap page reads it) and one
+# small named file per day in data/vercorin/lift-status/log/ (history of each winter).
+# Starts by itself once a day, 09:30 UTC (10:30 in winter, lifts open at 09:00);
+# or by hand: Actions > Lift status > Run workflow. Scheduled runs only start once
+# this file is on the main branch.
+name: Lift status
+
+on:
+  schedule:
+    - cron: '30 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lift-status
+  cancel-in-progress: false
+
+jobs:
+  status:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Fetch the status
+        run: python3 scripts/infosnow_status.py
+      - name: Save it
+        run: |
+          git config user.name "lift-status"
+          git config user.email "lift-status@users.noreply.github.com"
+          git add data/vercorin/lift-status
+          git commit -m "Lift status $(date -u +%F)" || exit 0
+          git pull --rebase -q origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
