@@ -1,0 +1,40 @@
+bbox 7.479137,46.095552,7.695272,46.291057
+alti squares found 391
+row 5126000 files 34 of 34 empty 0.0000 heights 512.084228515625 2008.314453125
+row 5125000 files 34 of 34 empty 0.0000 heights 506.0241394042969 2339.1982421875
+row 5124000 files 34 of 34 empty 0.0000 heights 505.2064514160156 2715.815673828125
+row 5123000 files 34 of 34 empty 0.0000 heights 504.7628479003906 2948.664794921875
+row 5122000 files 34 of 34 empty 0.0000 heights 687.6749267578125 2997.986083984375
+row 5121000 files 34 of 34 empty 0.0000 heights 822.4180297851562 3024.49462890625
+row 5120000 files 34 of 34 empty 0.0000 heights 894.1707153320312 2958.2451171875
+row 5119000 files 34 of 34 empty 0.0000 heights 972.4561767578125 2870.232666015625
+row 5118000 files 34 of 34 empty 0.0000 heights 1068.20703125 3007.037109375
+row 5117000 files 34 of 34 empty 0.0000 heights 1135.4901123046875 3081.85986328125
+row 5116000 files 34 of 34 empty 0.0000 heights 1206.455078125 3071.5556640625
+row 5115000 files 34 of 34 empty 0.0000 heights 1238.91845703125 3076.612548828125
+row 5114000 files 34 of 34 empty 0.0000 heights 1305.1070556640625 3097.518310546875
+row 5113000 files 34 of 34 empty 0.0000 heights 1410.2432861328125 3148.913818359375
+row 5112000 files 34 of 34 empty 0.0000 heights 1471.1572265625 3204.822998046875
+row 5111000 files 34 of 34 empty 0.0000 heights 1550.898681640625 3592.64599609375
+row 5110000 files 34 of 34 empty 0.0000 heights 1584.572509765625 3607.7109375
+row 5109000 files 34 of 34 empty 0.0000 heights 1500.4771728515625 3499.894775390625
+row 5108000 files 34 of 34 empty 0.0000 heights 1315.46923828125 3684.76611328125
+row 5107000 files 34 of 34 empty 0.0000 heights 1321.225341796875 3674.540771484375
+row 5106000 files 34 of 34 empty 0.0000 heights 1350.6617431640625 3317.772216796875
+geocover files ['geo/geologie-geocover_1287_2056.gpkg/GPKG\\fr\\111_Sierre.gpkg', 'geo/geologie-geocover_1307_2056.gpkg/GPKG\\fr\\122_Vissoie.gpkg', 'geo/geologie-geocover_1327_2056.gpkg/GPKG\\fr\\169_Evolene.gpkg', 'geo/geologie-geocover_fullcoverage_2056.gpkg/GC-V-CH\\fr\\GeoCover_CH.gpkg']
+geo classes 239 polygons 17419
+sentinel S2C_32TLS_20250204_0_L2A -1
+anniviersls_landscape_part1.zip 5 MB
+anniviersls_landscape_part2.zip 75 MB
+anniviersls_landscape_part3.zip 76 MB
+anniviersls_landscape_part4.zip 75 MB
+anniviersls_landscape_part5.zip 76 MB
+anniviersls_landscape_part6.zip 0 MB
+done
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
+swig/python detected a memory leak of type 'OGRFeatureShadow *', no destructor found.
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
+swig/python detected a memory leak of type 'OGRGeometryShadow *', no destructor found.
+swig/python detected a memory leak of type 'OGRFeatureShadow *', no destructor found.
