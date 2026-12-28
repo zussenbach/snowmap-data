@@ -7,7 +7,7 @@ Sources: Regione Autonoma Valle d'Aosta, DTM 2005/2008, 2 m (one zip for the who
 GeoDownload page), CC BY; Copernicus GLO-30 outside the region.
 Runs on GitHub (Actions > Landscape > antagnodterrain, free). Makes antagnodterrain_landscape_part*.zip.
 """
-import glob, os, sys, time, urllib.request, zipfile
+import os, subprocess, sys, time, urllib.request, zipfile
 import numpy as np
 from osgeo import gdal, osr
 gdal.UseExceptions()
@@ -34,17 +34,21 @@ def fetch(url, path):
     return False
 
 if not fetch(URL, 'dtm.zip'): sys.exit('the ground file could not be downloaded')
-z = zipfile.ZipFile('dtm.zip'); N = z.infolist(); print(len(N), 'files in it')
-for i in N[:60]: print('  ', i.filename, i.file_size)
-os.makedirs('dtm', exist_ok=True); z.extractall('dtm'); os.remove('dtm.zip')
-src = [f for f in glob.glob('dtm/**/*', recursive=True) if f.lower().endswith(('.tif', '.asc', '.img', '.flt', '.bil', '.adf', '.txt', '.grd'))]
-ok = []
-for f in src:
-    try: d = gdal.Open(f)
-    except Exception: continue
-    if not ok: print(gdal.Info(d)[:1800])
-    ok.append(f)
-print(len(ok), 'height grids')
+# one 9.9 GB text grid, packed in a way Python cannot read: unzip streams it, and only the part of the map is kept
+print(subprocess.run(['unzip', '-l', 'dtm.zip'], capture_output=True, text=True).stdout)
+name = 'DTM0508_002_UNICO'; print(subprocess.run(['unzip', '-p', 'dtm.zip', name + '.PRJ'], capture_output=True, text=True).stdout)
+subprocess.run('unzip -o -q dtm.zip DTM_Open_Data_CCBY.pdf && pdftotext -layout DTM_Open_Data_CCBY.pdf - | head -80', shell=True)
+p = subprocess.Popen(['unzip', '-p', 'dtm.zip', name + '.ASC'], stdout=subprocess.PIPE, bufsize=1 << 24); H = {}
+while len(H) < 6: k, v = p.stdout.readline().split(); H[k.decode().lower()] = float(v)
+print(H, flush=True); st, nc, nr = H['cellsize'], int(H['ncols']), int(H['nrows']); x0 = H.get('xllcorner', H.get('xllcenter', 0) - st / 2); y1 = H.get('yllcorner', H.get('yllcenter', 0) - st / 2) + nr * st
+c0, c1 = max(0, int((B5[0] - 600 - x0) / st)), min(nc, int((B5[2] + 600 - x0) / st)); r0, r1 = max(0, int((y1 - B5[3] - 600) / st)), min(nr, int((y1 - B5[1] + 600) / st))
+D = np.empty((r1 - r0, c1 - c0), np.float32)
+for r in range(r1):
+    l = p.stdout.readline()
+    if r >= r0: D[r - r0] = np.fromstring(l, dtype=np.float32, sep=' ')[c0:c1]
+    if r % 4000 == 0: print('row', r, 'of', r1, flush=True)
+p.kill(); os.remove('dtm.zip'); D[(D < 150) | (D > 4900)] = -32768
+o = gdal.GetDriverByName('GTiff').Create('dtm.tif', D.shape[1], D.shape[0], 1, gdal.GDT_Float32); o.SetGeoTransform((x0 + c0 * st, st, 0, y1 - r0 * st, 0, -st)); o.GetRasterBand(1).SetNoDataValue(-32768); o.GetRasterBand(1).WriteArray(D); o = None; del D; ok = ['dtm.tif']
 
 def warp(paths, b, res, alg, srs):
     v = gdal.BuildVRT('/vsimem/s.vrt', paths, outputSRS=srs) if srs else gdal.BuildVRT('/vsimem/s.vrt', paths)
