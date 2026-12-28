@@ -1,0 +1,74 @@
+https://geoprodotti.regione.vda.it/download/DTM0508_002/DTM0508_002_UNICO.zip 2605 MB
+Archive:  dtm.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+   502132  2025-07-09 11:30   DTM_Open_Data_CCBY.pdf
+9850802328  2025-07-09 11:16   DTM0508_002_UNICO.ASC
+      137  2025-07-09 11:16   DTM0508_002_UNICO.PRJ
+---------                     -------
+9851304597                     3 files
+
+Projection    UTM
+Zone          32
+Datum         EUR_M
+Spheroid      INT1909
+Units         METERS
+Zunits        NO
+Parameters    
+
+                              Licenza Creative Commons
+                      Attribuzione 4.0 Internazionale (CC BY 4.0)
+
+                         Modello Digitale del Terreno (DTM)
+                        Riutilizzo dei documenti e dei dati pubblici
+
+
+Il riutilizzo dei documenti e dei dati pubblici del Modello Digitale del Terreno (DTM) è
+stato concesso dalla Regione Autonoma Valle d’Aosta, ai sensi della DGR 1620 del 25
+novembre 2016, in qualità di soggetto a tale fine legittimato che ne detiene la piena
+disponibilità.
+
+In conformità alla DGR 899 del 27 giugno 2014, la Regione concede all’utente i dati del
+Modello Digitale del Terreno (DTM) con licenza Creative Commons Attribuzione 4.0
+Internazionale (CC BY 4.0).
+
+Pertanto l’utente è libero di:
+
+    Condividere - riprodurre, distribuire, comunicare al pubblico, esporre in pubblico,
+     rappresentare, eseguire e recitare questo materiale con qualsiasi mezzo e formato.
+
+    Modificare - remixare, trasformare il materiale e basarsi su di esso per le sue opere;
+     per qualsiasi fine, anche commerciale.
+
+Alle seguenti condizioni:
+
+    Attribuzione
+        o Deve riconoscere una menzione di paternità adeguata su tutti gli elaborati
+           che utilizzeranno dati estratti dal Modello Digitale del Terreno (DTM),
+           apponendo la seguente dicitura:
+
+                     Dati estratti dal Modello Digitale del Terreno (DTM) della Regione
+                      Autonoma Valle d’Aosta.
+
+           o Deve fornire un link alla licenza e indicare se sono state effettuate delle
+             modifiche. Può fare ciò in qualsiasi maniera ragionevole possibile, ma non
+             con modalità tali da suggerire che il licenziante avalli l’utente o il suo
+             utilizzo del materiale.
+
+    Divieto di restrizioni aggiuntive - non può applicare termini legali o misure
+     tecnologiche che impongano ad altri soggetti dei vincoli giuridici su quanto la
+     licenza consente loro di fare.
+{'ncols': 44174.0, 'nrows': 28557.0, 'xllcorner': 329116.000024, 'yllcorner': 5036774.999974, 'cellsize': 2.0, 'nodata_value': -9999.0}
+row 0 of 15244
+row 4000 of 15244
+row 8000 of 15244
+row 12000 of 15244
+2 m ground: 0.0% without data
+saved ant_dtm2m.tif (8000, 6500) 36.8 MB
+5 m: 48.0% outside the region
+Copernicus minus region: median -0.1 m, spread 13.9 m
+best shift of Copernicus (spread m, north m, east m): (12.503599166870117, -5, -5)
+saved ant_dem5m_w.tif (6000, 3600) 20.7 MB
+saved ant_dem5m_e.tif (6000, 3600) 17.9 MB
+done
+swig/python detected a memory leak of type 'OSRSpatialReferenceShadow *', no destructor found.
