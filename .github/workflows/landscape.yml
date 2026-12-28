@@ -24,7 +24,7 @@ jobs:
       - name: Install GDAL
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q gdal-bin python3-gdal python3-numpy
+          sudo apt-get install -y -q gdal-bin python3-gdal python3-numpy python3-scipy
 
       - name: Make the landscape
         run: |
