@@ -39,13 +39,16 @@ print(subprocess.run(['unzip', '-l', 'dtm.zip'], capture_output=True, text=True)
 name = 'DTM0508_002_UNICO'; print(subprocess.run(['unzip', '-p', 'dtm.zip', name + '.PRJ'], capture_output=True, text=True).stdout)
 subprocess.run('unzip -o -q dtm.zip DTM_Open_Data_CCBY.pdf && pdftotext -layout DTM_Open_Data_CCBY.pdf - | head -80', shell=True)
 p = subprocess.Popen(['unzip', '-p', 'dtm.zip', name + '.ASC'], stdout=subprocess.PIPE, bufsize=1 << 24); H = {}
-while len(H) < 6: k, v = p.stdout.readline().split(); H[k.decode().lower()] = float(v)
+while len(H) < 6: k, v = p.stdout.readline().replace(b',', b'.').split(); H[k.decode().lower()] = float(v)   # decimal commas
 print(H, flush=True); st, nc, nr = H['cellsize'], int(H['ncols']), int(H['nrows']); x0 = H.get('xllcorner', H.get('xllcenter', 0) - st / 2); y1 = H.get('yllcorner', H.get('yllcenter', 0) - st / 2) + nr * st
 c0, c1 = max(0, int((B5[0] - 600 - x0) / st)), min(nc, int((B5[2] + 600 - x0) / st)); r0, r1 = max(0, int((y1 - B5[3] - 600) / st)), min(nr, int((y1 - B5[1] + 600) / st))
 D = np.empty((r1 - r0, c1 - c0), np.float32)
 for r in range(r1):
     l = p.stdout.readline()
-    if r >= r0: D[r - r0] = np.fromstring(l, dtype=np.float32, sep=' ')[c0:c1]
+    if r >= r0:
+        l = np.fromstring(l.replace(b',', b'.'), dtype=np.float32, sep=' ')
+        if len(l) != nc: sys.exit('row %d has %d values, not %d' % (r, len(l), nc))
+        D[r - r0] = l[c0:c1]
     if r % 4000 == 0: print('row', r, 'of', r1, flush=True)
 p.kill(); os.remove('dtm.zip'); D[(D < 150) | (D > 4900)] = -32768
 o = gdal.GetDriverByName('GTiff').Create('dtm.tif', D.shape[1], D.shape[0], 1, gdal.GDT_Float32); o.SetGeoTransform((x0 + c0 * st, st, 0, y1 - r0 * st, 0, -st)); o.GetRasterBand(1).SetNoDataValue(-32768); o.GetRasterBand(1).WriteArray(D); o = None; del D; ok = ['dtm.tif']
