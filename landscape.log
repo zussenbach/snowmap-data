@@ -1,0 +1,72 @@
+OpenStreetMap -> ski.geojson
+   asking overpass-api.de ...
+   13187 features saved
+OpenStreetMap -> land.geojson
+   asking overpass-api.de ...
+   13784 features saved
+   asking overpass-api.de ...
+https://mappe.regione.vda.it/pub/geonavitg/geodownload.asp?carta=DTM0508 200 16999 text/html; charset=UTF-8
+https://mappe.regione.vda.it/pub/geonavitg/geodownload.asp?carta=DSM0508 200 16999 text/html; charset=UTF-8
+https://mappe.regione.vda.it/pub/geonavitg/GeoDownload.htm?carta=DTM0508 200 6651 text/html; charset=UTF-8
+https://mappe.regione.vda.it/INVA/javascript/InvaGeoCalcFunction.js 200 13384 application/javascript
+https://mappe.regione.vda.it/INVA/javascript/InvaGeometryFunction.js 200 11911 application/javascript
+https://mappe.regione.vda.it/INVA/javascript/InvaGlobalVariables.js 200 89500 application/javascript
+https://mappe.regione.vda.it/pub/GeoNavITG/include/GlobalFunction.js 200 37960 application/javascript
+https://www.regione.vda.it/enti_locali/cartella_i.asp?pk_cartelle=182 200 40638 text/html
+https://www.regione.vda.it/wwwtemplate/2012/js/i18nstrings.js 200 281 application/javascript
+https://www.regione.vda.it/wwwtemplate/2012/js/jquery.min.1.10.2.js 200 93100 application/javascript
+https://www.regione.vda.it/wwwtemplate/2012/js/jquery-ui.min.1.10.3.js 200 228077 application/javascript
+https://www.regione.vda.it/wwwtemplate/2012/js/jquery-ui-i-1.10.3-18n.min.js 200 4912 application/javascript
+https://www.regione.vda.it/wwwtemplate/2012/js/jquery.scrollable-1.0.2.min.js 200 6225 application/javascript
+https://www.regione.vda.it/wwwtemplate/2012/js/jquery.fancybox-1.3.4/fancybox/jquery.mousewheel-3.0.4.pack.js 200 1279 application/javascript
+https://www.regione.vda.it/wwwtemplate/2012/js/jqueryfancybox-134/fancybox/jquery.fancybox-1.3.4.pack.js 200 29797 application/javascript
+https://www.regione.vda.it/wwwtemplate/2012/js/main.js 200 14129 application/javascript
+https://www.regione.vda.it/default_i.asp 200 73454 text/html
+https://www.regione.vda.it/enti_locali/cartella_f.asp?pk_cartelle=182 200 43969 text/html
+https://www.regione.vda.it/informazioni_utili/pec_i.aspx 200 53034 text/html; charset=utf-8
+https://www.regione.vda.it/intranet/intranet_i.aspx 200 35452 text/html; charset=utf-8
+https://www.regione.vda.it/informazioni_utili/contatti_i.asp 200 38935 text/html
+https://www.regione.vda.it/amministrazione/default_i.asp 200 37197 text/html
+https://www.regione.vda.it/amministrazionetrasparente/default_i.aspx 200 52006 text/html; charset=utf-8
+https://www.regione.vda.it/cug/default_i.aspx 200 37924 text/html; charset=utf-8
+https://consultazionedelibere.regione.vda.it/amministrazione/Delibere/default_i.aspx <urlopen error timed out>
+https://consultazionepd.regione.vda.it/amministrazione/atti/default_i.aspx <urlopen error timed out>
+https://consultazionepd.regione.vda.it/amministrazione/atti/ricerca_ppr_i.aspx <urlopen error timed out>
+https://www.regione.vda.it/amministrazione/elezioni/default_i.aspx 200 41291 text/html; charset=utf-8
+https://www.regione.vda.it/amministrazionetrasparente/organizzazione/articolazioneuffici/articolazione/default_i.asp 200 41560 text/html
+https://www.regione.vda.it/affari_legislativi/default_i.asp 200 35202 text/html
+https://www.regione.vda.it/agricoltura/default_i.asp 200 64400 text/html
+https://www.regione.vda.it/artigianato/default_i.asp 200 36746 text/html
+https://www.regione.vda.it/finanze/default_i.asp 200 37411 text/html
+https://www.regione.vda.it/contratti_pubblici/default_i.aspx 200 37620 text/html; charset=utf-8
+https://www.regione.vda.it/coopsviluppo/default_i.asp <urlopen error timed out>
+https://www.regione.vda.it/corpoforestale/default_i.asp 200 45507 text/html
+https://www.regione.vda.it/vvf/default_i.asp 200 55685 text/html
+https://www.regione.vda.it/cultura/default_i.asp 200 53319 text/html
+https://www.regione.vda.it/protezione_civile/centrale_unica_soccorso/default_i.aspx 200 52330 text/html; charset=utf-8
+https://www.regione.vda.it/energia/default_i.asp 200 51178 text/html
+https://www.regione.vda.it/enti_locali/default_i.asp 200 43300 text/html
+https://www.regione.vda.it/EspropriazioniPatrimonio/default_i.aspx 200 33230 text/html; charset=utf-8
+https://www.regione.vda.it/europa/europe_direct/default_i.asp 200 84405 text/html; charset=utf-8
+https://www.regione.vda.it/formazione_personale_regionale/default_i.aspx 200 32791 text/html; charset=utf-8
+https://www.regione.vda.it/istruzione/default_i.asp 200 39669 text/html
+https://www.regione.vda.it/lavoro/default_i.aspx 200 63912 text/html; charset=utf-8
+https://www.regione.vda.it/nuvv/default_i.asp 200 37876 text/html
+https://www.regione.vda.it/operepubbliche/default_i.asp 200 137137 text/html
+https://www.regione.vda.it/servsociali/default_i.asp 200 51348 text/html
+https://www.regione.vda.it/Portale_imprese/default_i.asp 200 64347 text/html; charset=utf-8
+https://www.regione.vda.it/protezione_civile/default_i.asp 200 53520 text/html
+https://www.regione.vda.it/risorsenaturali/default_i.asp 200 39969 text/html
+https://www.regione.vda.it/sanita/default_i.asp 200 50284 text/html
+https://www.regione.vda.it/servizio_volontario_europeo/default_i.aspx 200 39820 text/html; charset=utf-8
+https://www.regione.vda.it/sport_provv_impianti/default_i.aspx 200 33590 text/html; charset=utf-8
+https://www.regione.vda.it/statistica/default_i.asp 200 74298 text/html
+https://www.regione.vda.it/territorio/default_i.asp 200 54367 text/html
+https://www.regione.vda.it/finanze/tributi/default_i.asp 200 50926 text/html
+https://www.regione.vda.it/asstur/default_i.asp 200 46807 text/html
+https://www.regione.vda.it/pressevda/default_i.asp 200 56438 text/html
+https://www.regione.vda.it/giudicedipace/default_i.aspx 200 39629 text/html; charset=utf-8
+https://www.regione.vda.it/statistica/statistiche_per_argomento/prezzi/default_i.asp 200 34279 text/html
+https://www.regione.vda.it/informazioni_utili/default_i.aspx 200 34176 text/html; charset=utf-8
+https://www.regione.vda.it/sanita/prevenzione/sicurezza_alimentare/allerta/elenco_i.asp 200 36522 text/html
+done
